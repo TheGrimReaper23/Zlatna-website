@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zlatna | Our Values</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,300&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="olive-page">
+
+  <header class="site-header site-header-solid olive-header shop-nav-image-header">
+    <nav class="navbar">
+      <a href="index.html" class="logo">
+        <img src="images/logo.png" alt="Zlatna — Taste Gold" class="logo-img">
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link"><img src="icon_transparent.png" alt="" class="nav-olive-icon">Homepage</a></li>
+
+        <li class="dropdown">
+          <a href="order.html" class="nav-link"><img src="icon_transparent.png" alt="" class="nav-olive-icon">Order Your Bottle</a>
+          <ul class="dropdown-menu">
+            <li><a href="shop.html">Harmony EVOO</a></li>
+            <li><a href="#" class="discontinued">Sweet Dreams EVOO</a></li>
+          </ul>
+        </li>
+
+        <li><a href="story.html" class="nav-link"><img src="icon_transparent.png" alt="" class="nav-olive-icon">Discover Our Story</a></li>
+
+        <li class="dropdown">
+          <a href="#" class="nav-link active"><img src="icon_transparent.png" alt="" class="nav-olive-icon">Explore More</a>
+          <ul class="dropdown-menu">
+            <li><a href="heritage.html">The Land &amp; Heritage</a></li>
+            <li><a href="values.html">Our Values</a></li>
+            
+          </ul>
+        </li>
+
+        <li><a href="contact.html" class="nav-link"><img src="icon_transparent.png" alt="" class="nav-olive-icon">Contact</a></li>
+      </ul>
+
+      <a href="#" class="nav-button">Log In</a>
+    </nav>
+  </header>
+
+  <section class="shop-page-hero-banner">
+    <div class="shop-page-hero-overlay"></div>
+    <div class="container shop-page-hero-content">
+      <h1>Our Values</h1>
+    </div>
+  </section>
+
+  <main class="values-olive-main">
+    <section class="values-section">
+      <div class="container values-grid">
+        <div class="values-image-wrap">
+          <img src="images/values.webp" alt="Our values">
+        </div>
+
+        <div class="values-content">
+          <p class="small-label">Extra Virgin Olive Oil</p>
+          <h1>Our Values</h1>
+          <p>
+            At Zlatna, we believe in the power of quality, authenticity, and community. Rooted in the
+            spirit of friendship and driven by a passion for exceptional products, we are dedicated to
+            bringing the finest Croatian olive oil to the world. Our values reflect our commitment to
+            craftsmanship, sustainability, and creating meaningful connections. We believe in doing
+            things the right way - honestly, responsibly, and with heart.
+          </p>
+
+          <div class="values-cards">
+            <div class="value-box">
+              <div class="value-title-row">
+                <img src="images/star.webp" alt="" class="value-icon-img" aria-hidden="true">
+                <h3>Craftsmanship</h3>
+              </div>
+              <p>A dedication to perfection, from tree to table, ensuring every drop reflects the finest quality and tradition.</p>
+            </div>
+
+            <div class="value-box">
+              <div class="value-title-row">
+                <img src="images/heartbeat.webp" alt="" class="value-icon-img" aria-hidden="true">
+                <h3>Healthy</h3>
+              </div>
+              <p>Promoting wellness through natural, nutrient-rich products that nourish both body and soul.</p>
+            </div>
+
+            <div class="value-box">
+              <div class="value-title-row">
+                <img src="images/planet-earth.webp" alt="" class="value-icon-img" aria-hidden="true">
+                <h3>Sustainability</h3>
+              </div>
+              <p>Respecting the earth by embracing eco-friendly practices and supporting a greener, more balanced future.</p>
+            </div>
+
+            <div class="value-box">
+              <div class="value-title-row">
+                <img src="images/friendship.webp" alt="" class="value-icon-img" aria-hidden="true">
+                <h3>Friendship</h3>
+              </div>
+              <p>Fostering genuine connections through shared experiences, trust, and the simple joy of coming together.</p>
+            </div>
+          </div>
+
+          <p class="values-note">Because the best things in life always come with a little extra. <span aria-hidden="true">Olive</span></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="lux-footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="footer-brand-logo-link">
+          <img src="images/logo.png" alt="Zlatna - Taste Gold" class="footer-brand-logo">
+        </a>
+        <p class="footer-tagline">Taste Gold</p>
+        <p>Call us: +32 (0)4 84 82 88 48</p>
+        <p>Email us: info@zlatna.be</p>
+      </div>
+
+      <div class="footer-links-block">
+        <h3>Our Company</h3>
+        <ul>
+          <li><a href="story.html">Our Story</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms Of Service</a></li>
+          <li><a href="#">Return &amp; Refunds</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-block">
+        <h3>Customer Service</h3>
+        <ul>
+          <li><a href="#">My Account</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="health.html">Health Benefits</a></li>
+          <li><a href="values.html">Our Values</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <div>
+        <h3>Get In Touch</h3>
+        <p>Sign up for new arrivals, offers, and more!</p>
+      </div>
+
+      <form class="subscribe-form">
+        <input type="email" placeholder="Your Email Address">
+        <button type="submit">SUBSCRIBE</button>
+      </form>
+    </div>
+
+    <div class="footer-legal">
+      <div class="container footer-legal-inner">
+        <p>All Rights Reserved &copy; 2025 Zlatna &nbsp;&middot;&nbsp; VAT: BE 0770 340 301</p>
+        <div class="footer-legal-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Settings</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

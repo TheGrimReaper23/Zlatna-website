@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zlatna | Homepage</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,300&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="home-page">
+
+  <header class="site-header site-header-absolute">
+    <nav class="navbar">
+      <a href="index.html" class="logo">
+        <img src="images/logo.png" alt="Zlatna — Taste Gold" class="logo-img">
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link active"><img src="icon_transparent.png" alt="" class="nav-olive-icon">Homepage</a></li>
+
+        <li class="dropdown">
+          <a href="order.html" class="nav-link"><img src="icon_transparent.png" alt="" class="nav-olive-icon">Order Your Bottle</a>
+          <ul class="dropdown-menu">
+            <li><a href="shop.html">Harmony EVOO</a></li>
+            <li><a href="#" class="discontinued">Sweet Dreams EVOO</a></li>
+          </ul>
+        </li>
+
+        <li><a href="story.html" class="nav-link"><img src="icon_transparent.png" alt="" class="nav-olive-icon">Discover Our Story</a></li>
+
+        <!-- <li class="dropdown">
+          <a href="#" class="nav-link"><img src="icon_transparent.png" alt="" class="nav-olive-icon">Explore More</a>
+          <ul class="dropdown-menu">
+            <li><a href="heritage.html">The Land &amp; Heritage</a></li>
+            <li><a href="values.html">Our Values</a></li>
+          </ul>
+        </li> -->
+
+        <li><a href="contact.html" class="nav-link"><img src="icon_transparent.png" alt="" class="nav-olive-icon">Contact</a></li>
+      </ul>
+
+      <a href="https://shopify.com/authentication/87244898630/login?client_id=5f60237b-406c-4894-9e4f-01b662d44202&locale=en-BE&redirect_uri=%2Fauthentication%2F87244898630%2Foauth%2Fauthorize%3Fclient_id%3D5f60237b-406c-4894-9e4f-01b662d44202%26locale%3Den-BE%26nonce%3Df61722a3-b501-45a7-aa2b-c6282fb7d724%26redirect_uri%3Dhttps%253A%252F%252Fshopify.com%252F87244898630%252Faccount%252Fcallback%26region_country%3DBE%26response_type%3Dcode%26scope%3Dopenid%2Bemail%2Bcustomer-account-api%253Afull%26state%3DhWNAVv6xh0EgAxeu1ZYfv4wV&region_country=BE" class="nav-button">Log In</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-home">
+      <div class="hero-slideshow">
+        <div class="hero-slide active" style="background-image: url('images/1.jpg')"></div>
+        <div class="hero-slide" style="background-image: url('222.jpeg'); background-position: center top;"></div>
+      </div>
+      <div class="hero-home-overlay"></div>
+
+      <div class="hero-home-content">
+        <p class="hero-kicker">Hand Picked &nbsp;·&nbsp; Heart Crafted</p>
+        <h1>From The Top Of The Tree To The Top Of The World</h1>
+        <p class="hero-small-text">
+          We are dedicated to bringing the finest Croatian olive oil to the world.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="order.html" class="btn btn-gold">Order Your Bottle</a>
+          <a href="heritage.html" class="btn btn-outline-light">Discover Istria</a>
+        </div>
+      </div>
+
+      <div class="hero-dots">
+        <button class="hero-dot active" data-index="0"></button>
+        <button class="hero-dot" data-index="1"></button>
+      </div>
+    </section>
+
+    <section class="home-featured-product-section">
+      <div class="container home-featured-grid">
+        <div class="home-featured-left">
+          <div class="home-featured-image-wrap">
+            <img src="888.jpeg" alt="Harmony EVOO bottle" class="home-featured-image">
+          </div>
+        </div>
+
+        <div class="home-featured-right">
+          <p class="home-featured-kicker">BUY NOW - QUICK &amp; EASY CHECKOUT</p>
+          <h2>Harmony EVOO</h2>
+
+          <div class="home-featured-price-row">
+            <span class="home-featured-current-price">€11,95</span>
+            <span class="home-featured-old-price">€17,95</span>
+          </div>
+
+          <p class="home-featured-tax-note">Tax included.</p>
+
+          <h3 class="home-featured-subtitle">Choose Your Bottle Size</h3>
+          <div class="home-featured-size-options" aria-label="Bottle size options">
+            <button type="button" class="home-featured-size-btn active" aria-pressed="true">250 Ml</button>
+            <button type="button" class="home-featured-size-btn" aria-pressed="false">500 Ml</button>
+          </div>
+
+          <div class="home-featured-purchase-row">
+            <div class="home-featured-qty-box" aria-label="Quantity selector">
+              <button type="button" aria-label="Decrease quantity">-</button>
+              <span>1</span>
+              <button type="button" aria-label="Increase quantity">+</button>
+            </div>
+
+            <button type="button" class="home-featured-soldout-btn" disabled>Sold Out</button>
+          </div>
+
+          <div class="home-featured-divider"></div>
+
+          <div class="home-featured-links-row">
+            <a href="#">Share</a>
+            <a href="shop.html">View full details →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-health-section">
+      <div class="container home-health-inner">
+        <div class="home-health-heading center-text">
+          <img src="icon_transparent.png" alt="" class="home-health-heading-icon" aria-hidden="true">
+          <h2>Health Benefits</h2>
+          <p>
+            Extra Virgin Olive Oil is rich in monounsaturated fats, antioxidants and vitamins,
+            offering a variety of health benefits. Here are just a few:
+          </p>
+        </div>
+
+        <div class="home-health-layout">
+          <div class="home-benefit-col">
+            <article class="home-benefit-item">
+              <div class="home-benefit-title-row">
+                <h3>Supports heart health</h3>
+                <span class="home-benefit-icon-wrap"><img src="images/healthcare-heart.svg" alt="Heart health icon" class="home-benefit-icon"></span>
+              </div>
+              <p>Lower bad cholesterol (LDL) levels and reduce risk of heart disease.</p>
+            </article>
+
+            <article class="home-benefit-item">
+              <div class="home-benefit-title-row">
+                <h3>Supports Brain Function</h3>
+                <span class="home-benefit-icon-wrap"><img src="images/brain-illustration.svg" alt="Brain function icon" class="home-benefit-icon"></span>
+              </div>
+              <p>Better cognitive function and may protect against age-related mental decline.</p>
+            </article>
+
+            <article class="home-benefit-item">
+              <div class="home-benefit-title-row">
+                <h3>Anti-inflammatory effects</h3>
+                <span class="home-benefit-icon-wrap"><img src="images/shield-antivirus.svg" alt="Anti-inflammatory icon" class="home-benefit-icon"></span>
+              </div>
+              <p>The polyphenols may help reduce inflammation in the body.</p>
+            </article>
+
+            <article class="home-benefit-item">
+              <div class="home-benefit-title-row">
+                <h3>Improves Digestion</h3>
+                <span class="home-benefit-icon-wrap"><img src="images/stomach-5.svg" alt="Digestion icon" class="home-benefit-icon"></span>
+              </div>
+              <p>Improve gut health by promoting the production of beneficial bile.</p>
+            </article>
+          </div>
+
+          <div class="home-health-center-image">
+            <img src="777.png" alt="Zlatna bottle">
+          </div>
+
+          <div class="home-benefit-col">
+            <article class="home-benefit-item">
+              <div class="home-benefit-title-row">
+                <span class="home-benefit-icon-wrap"><img src="images/hair-root.svg" alt="Skin and hair icon" class="home-benefit-icon"></span>
+                <h3>Skin and hair care</h3>
+              </div>
+              <p>Help nourish and hydrate the skin, preventing dryness and premature aging.</p>
+            </article>
+
+            <article class="home-benefit-item">
+              <div class="home-benefit-title-row">
+                <span class="home-benefit-icon-wrap"><img src="images/weight.svg" alt="Weight management icon" class="home-benefit-icon"></span>
+                <h3>Weight Management</h3>
+              </div>
+              <p>Helps regulate blood sugar levels and supports healthy metabolism.</p>
+            </article>
+
+            <article class="home-benefit-item">
+              <div class="home-benefit-title-row">
+                <span class="home-benefit-icon-wrap"><img src="images/nuts.svg" alt="Healthy fats icon" class="home-benefit-icon"></span>
+                <h3>Rich in healthy monounsaturated fats</h3>
+              </div>
+              <p>Lower bad cholesterol, reduce inflammation, and support overall wellness.</p>
+            </article>
+
+            <article class="home-benefit-item">
+              <div class="home-benefit-title-row">
+                <span class="home-benefit-icon-wrap"><img src="images/health-monitor.svg" alt="Immune support icon" class="home-benefit-icon"></span>
+                <h3>Supports Immune System</h3>
+              </div>
+              <p>Support healthy immune function and help protect against infection.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="lux-footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="footer-brand-logo-link">
+          <img src="images/logo.png" alt="Zlatna - Taste Gold" class="footer-brand-logo">
+        </a>
+        <p class="footer-tagline">Taste Gold</p>
+        <p>Call us: +32 (0)4 84 82 88 48</p>
+        <p>Email us: info@zlatna.be</p>
+      </div>
+
+      <div class="footer-links-block">
+        <h3>Our Company</h3>
+        <ul>
+          <li><a href="story.html">Our Story</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms Of Service</a></li>
+          <li><a href="#">Return &amp; Refunds</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-block">
+        <h3>Customer Service</h3>
+        <ul>
+          <li><a href="#">My Account</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="health.html">Health Benefits</a></li>
+          <li><a href="values.html">Our Values</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <div>
+        <h3>Get In Touch</h3>
+        <p>Sign up for new arrivals, offers, and more!</p>
+      </div>
+
+      <form class="subscribe-form">
+        <input type="email" placeholder="Your Email Address">
+        <button type="submit">SUBSCRIBE</button>
+      </form>
+    </div>
+
+    <div class="footer-legal">
+      <div class="container footer-legal-inner">
+        <p>All Rights Reserved &copy; 2025 Zlatna &nbsp;&middot;&nbsp; VAT: BE 0770 340 301</p>
+        <div class="footer-legal-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Settings</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function() {
+      const slides = document.querySelectorAll('.hero-slide');
+      const dots   = document.querySelectorAll('.hero-dot');
+      let current  = 0;
+
+      function goTo(n) {
+        slides[current].classList.remove('active');
+        dots[current].classList.remove('active');
+        current = n;
+        slides[current].classList.add('active');
+        dots[current].classList.add('active');
+      }
+
+      dots.forEach(function(dot, i) {
+        dot.addEventListener('click', function() { goTo(i); });
+      });
+
+      setInterval(function() { goTo((current + 1) % slides.length); }, 5000);
+    })();
+  </script>
+
+</body>
+</html>

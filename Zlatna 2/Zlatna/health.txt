@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zlatna | Health Benefits</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,300&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="olive-page">
+
+  <header class="site-header site-header-solid olive-header">
+    <nav class="navbar">
+      <a href="index.html" class="logo">
+        <img src="images/logo.png" alt="Zlatna — Taste Gold" class="logo-img">
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link"><img src="icon_transparent.png" alt="" class="nav-olive-icon">Homepage</a></li>
+
+        <li class="dropdown">
+          <a href="order.html" class="nav-link"><img src="icon_transparent.png" alt="" class="nav-olive-icon">Order Your Bottle</a>
+          <ul class="dropdown-menu">
+            <li><a href="shop.html">Harmony EVOO</a></li>
+            <li><a href="#" class="discontinued">Sweet Dreams EVOO</a></li>
+          </ul>
+        </li>
+
+        <li><a href="story.html" class="nav-link"><img src="icon_transparent.png" alt="" class="nav-olive-icon">Discover Our Story</a></li>
+
+        <li class="dropdown">
+          <a href="#" class="nav-link active"><img src="icon_transparent.png" alt="" class="nav-olive-icon">Explore More</a>
+          <ul class="dropdown-menu">
+            <li><a href="heritage.html">The Land &amp; Heritage</a></li>
+            <li><a href="values.html">Our Values</a></li>
+            <li><a href="health.html">Health Benefits</a></li>
+          </ul>
+        </li>
+
+        <li><a href="contact.html" class="nav-link"><img src="icon_transparent.png" alt="" class="nav-olive-icon">Contact</a></li>
+      </ul>
+
+      <a href="#" class="nav-button">Log In</a>
+    </nav>
+  </header>
+
+  <main class="health-olive-main">
+    <section class="health-hero">
+      <div class="container center-text">
+        <p class="leaf-top">✦</p>
+        <h1>Health Benefits</h1>
+        <p class="health-lead">
+          Extra Virgin Olive Oil is rich in monounsaturated fats, antioxidants and vitamins,
+          offering a wide variety of health benefits. Here are just a few:
+        </p>
+
+        <div class="health-layout">
+
+          <!-- Left column -->
+          <div class="health-col">
+            <div class="benefit-item">
+              <div class="benefit-icon">♥</div>
+              <h3>Supports Heart Health</h3>
+              <p>Lowers bad cholesterol (LDL) levels and reduces risk of heart disease.</p>
+            </div>
+
+            <div class="benefit-item">
+              <div class="benefit-icon">🧠</div>
+              <h3>Supports Brain Function</h3>
+              <p>Better cognitive function and may protect against age-related mental decline.</p>
+            </div>
+
+            <div class="benefit-item">
+              <div class="benefit-icon">🌿</div>
+              <h3>Anti-inflammatory Effects</h3>
+              <p>The polyphenols may help reduce inflammation throughout the body.</p>
+            </div>
+
+            <div class="benefit-item">
+              <div class="benefit-icon">✦</div>
+              <h3>Improves Digestion</h3>
+              <p>Improves gut health by promoting the production of beneficial bile in the liver.</p>
+            </div>
+          </div>
+
+          <!-- Centre bottle -->
+          <div class="health-center-bottle">
+            <img src="health-bottle.png" alt="Zlatna bottle">
+          </div>
+
+          <!-- Right column -->
+          <div class="health-col">
+            <div class="benefit-item">
+              <div class="benefit-icon">✿</div>
+              <h3>Skin &amp; Hair Care</h3>
+              <p>Helps nourish and hydrate the skin, preventing dryness and premature aging.</p>
+            </div>
+
+            <div class="benefit-item">
+              <div class="benefit-icon">⚖</div>
+              <h3>Weight Management</h3>
+              <p>Helps regulate blood sugar levels and supports a healthy metabolism.</p>
+            </div>
+
+            <div class="benefit-item">
+              <div class="benefit-icon">◈</div>
+              <h3>Healthy Fats</h3>
+              <p>Lowers bad cholesterol, reduces inflammation, and supports overall wellness.</p>
+            </div>
+
+            <div class="benefit-item">
+              <div class="benefit-icon">🛡</div>
+              <h3>Supports Immune System</h3>
+              <p>Strengthens the immune system, helping protect against infections.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="lux-footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="footer-brand-logo-link">
+          <img src="images/logo.png" alt="Zlatna - Taste Gold" class="footer-brand-logo">
+        </a>
+        <p class="footer-tagline">Taste Gold</p>
+        <p>Call us: +32 (0)4 84 82 88 48</p>
+        <p>Email us: info@zlatna.be</p>
+      </div>
+
+      <div class="footer-links-block">
+        <h3>Our Company</h3>
+        <ul>
+          <li><a href="story.html">Our Story</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms Of Service</a></li>
+          <li><a href="#">Return &amp; Refunds</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-block">
+        <h3>Customer Service</h3>
+        <ul>
+          <li><a href="#">My Account</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="health.html">Health Benefits</a></li>
+          <li><a href="values.html">Our Values</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <div>
+        <h3>Get In Touch</h3>
+        <p>Sign up for new arrivals, offers, and more!</p>
+      </div>
+
+      <form class="subscribe-form">
+        <input type="email" placeholder="Your Email Address">
+        <button type="submit">SUBSCRIBE</button>
+      </form>
+    </div>
+
+    <div class="footer-legal">
+      <div class="container footer-legal-inner">
+        <p>All Rights Reserved &copy; 2025 Zlatna &nbsp;&middot;&nbsp; VAT: BE 0770 340 301</p>
+        <div class="footer-legal-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Settings</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
